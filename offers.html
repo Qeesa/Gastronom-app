@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gastronom • Offers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="brand">Gastronom</a>
+    <nav class="nav">
+      <a href="menu.html">Menu</a>
+      <a href="offers.html" class="active">Offers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="offers-wrap">
+    <h1 class="title">🔥 Hot Offers</h1>
+
+    <!-- Invite & Earn -->
+    <article class="card">
+      <h2>Invite &amp; Earn</h2>
+      <p>
+        Bring a friend to Gastronom! When they place their first order using your
+        unique code, you both get <strong>₦500 off</strong> your next meal.
+      </p>
+      <a
+        class="btn"
+        href="https://wa.me/2348162116459?text=Hi%20Gastronom!%20Please%20send%20me%20my%20referral%20code%20so%20I%20can%20invite%20friends."
+        target="_blank" rel="noopener"
+      >Get My Code on WhatsApp</a>
+    </article>
+
+    <!-- Tasting Thursday -->
+    <article class="card">
+      <h2>Tasting Thursday</h2>
+      <p>
+        Every Thursday, we pick a random menu item and add a free mini tasting to your order.
+        Could be Hot Mayi Bites, could be Mayi Freak Rice… you never know 😉
+      </p>
+      <a
+        class="btn"
+        href="https://wa.me/2348162116459?text=Hi%20Gastronom!%20What%27s%20today%E2%80%99s%20Tasting%20Thursday%20pick%3F"
+        target="_blank" rel="noopener"
+      >See Today’s Pick</a>
+    </article>
+
+    <!-- Snap & Win -->
+    <article class="card">
+      <h2>Snap &amp; Win</h2>
+      <p>
+        Take a beautiful pic of your meal, post on Instagram or TikTok with
+        <strong>#GastronomVibes</strong>, then send us the link.
+      </p>
+      <a
+        class="btn"
+        href="https://wa.me/2348162116459?text=Hi%20Gastronom!%20Here%20is%20my%20Snap%20%26%20Win%20entry%3A%20"
+        target="_blank" rel="noopener"
+      >Submit via WhatsApp</a>
+    </article>
+
+    <!-- RSVP -->
+    <article class="card highlight">
+      <h2>RSVP: Secret Recipe Tester</h2>
+      <p>
+        For our most loyal foodies — if you’ve ordered 4 times in a row, you can test unreleased
+        recipes and help shape the menu. 🍽✨
+      </p>
+      <a
+        class="btn btn-gold"
+        href="https://wa.me/2348162116459?text=Hi%20Gastronom!%20I%27ve%20ordered%204%2B%20times%20and%20want%20to%20RSVP%20for%20Secret%20Recipe%20Testing.%20Name%3A%20%5BYour%20Name%5D.%20Phone%3A%20%5BYour%20Number%5D."
+        target="_blank" rel="noopener"
+      >RSVP on WhatsApp</a>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Gastronom
+  </footer>
+
+  <script>
+    // only sets the year (no other JS needed)
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

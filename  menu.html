@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gastronom — Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="page page-menu">
+
+  <header class="topbar">
+    <a class="brand" href="index.html">Gastronom</a>
+    <button id="navToggle2" class="nav-toggle" aria-label="Open menu">☰</button>
+    <nav id="nav2" class="nav">
+      <a class="active" href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+  </header>
+<!-- Pre-Order Alert Bar -->
+<div class="preorder-alert" onclick="window.location.href='menu.html'">
+  📦 All meals must be pre-ordered at least 2 hours before delivery — Menu below!
+</div>
+
+<!-- Your existing menu code goes below -->
+  <main>
+    <section class="section">
+      <h1 class="page-title">Menu — Signature Picks</h1>
+
+      <div class="grid">
+        <!-- card template: change image, title, text, price -->
+        <article class="menu-card reveal" data-item="Mayi Freak Rice" data-price="4000">
+          <div class="card-thumb" style="background-image:url('rice.jpg')"></div>
+          <div class="card-body">
+            <h3>Mayi Freak Rice</h3>
+            <p> A wild mix of Jollof fire, Suya spice, fried rice crunch, and jambalaya soul — all in one plate. Packed with tender chicken or beef, sweet corn, bell peppers, and our secret smoky-sweet jambalaya sauce.
+🔥 Warning: One bite and you’re hooked.
+ 
+</p>
+            <div class="row">
+              <span class="price">₦4000</span>
+              <button class="btn primary order" data-item="Mayi Freak Rice">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-item="Hot Mayi Bites" data-price="1800">
+          <div class="card-thumb" style="background-image:url('sas.jpg')"></div>
+          <div class="card-body">
+            <h3>Hot Mayi Bites</h3>
+            <p> Not your regular snack — it’s a little box of surprises! A spicy, crunchy mashup with proteins you don’t see coming, veggies for that pop of freshness, and a secret sauce that wakes up your taste buds. Every bite? A new adventure. 
+ 
+</p>
+            <div class="row">
+              <span class="price">₦1800 </span>
+              <button class="btn primary order" data-item="Hot Mayi Bites">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-item="Mayi Fire Pizza" data-price="4000">
+          <div class="card-thumb" style="background-image:url('pizza.jpg')"></div>
+          <div class="card-body">
+            <h3>Mayi Fire Pizza (Plated)</h3>
+            <p>Small but mighty. Nigerian-style pizza topped with wara cheese, your choice of sausage, tuna & sweet corn, or hot asun, finished with crushed kuli-kuli for that unexpected crunch.
+🍕 Plate-size perfection — made for one, but good enough to fight over.
+
+ </p>
+            <div class="row">
+              <span class="price">₦4000</span>
+              <button class="btn primary order" data-item="Mayi Fire Pizza">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-item="Mayi Shawarma" data-price="3000">
+          <div class="card-thumb" style="background-image:url('saw.jpg')"></div>
+          <div class="card-body">
+            <h3>Plated Shawarma</h3>
+            <p>Homemade burnt-style flatbread, coated with fried egg, packed with seasoned protein (your choice: chicken, beef, or shrimp), sausage, crispy fries, and our legit made-to-go shawarma sauce.
+🥙 Bite once… crave forever.
+ </p>
+            <div class="row">
+              <span class="price">₦3000</span>
+              <button class="btn primary order" data-item="Mayi Shawarma">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-item="Chicken & Chips" data-price="3500">
+          <div class="card-thumb" style="background-image:url('chicken.jpg')"></div>
+          <div class="card-body">
+            <h3>Chicken & Chips (Mayi Twist)</h3>
+            <p>Crispy, herb-dusted Irish potato fries served with our golden, perfectly seasoned fried chicken — paired with your pick of our 4 house sauces.
+Tip: Best eaten with your hands, no shame.
+
+ </p>
+            <div class="row">
+              <span class="price">₦3500</span>
+              <button class="btn primary order" data-item="Chicken & Chips">Order</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-item="Sausage & Chips" data-price="2500">
+          <div class="card-thumb" style="background-image:url('chips.jpg')"></div>
+          <div class="card-body">
+            <h3>Sausage & Chips</h3>
+            <p>Crispy  golden fries made from fresh Irish potatoes, sprinkled with special herbs. Juicy, well-seasoned sausages fried to perfection. Served with your pick of dipping sauce — spicy, creamy, or tangy.
+
+</p>
+            <div class="row">
+              <span class="price">₦2500</span>
+              <button class="btn primary order" data-item="Sausage & Chips">Order</button>
+            </div>
+          </div>
+        </article>
+        
+        
+      
+  <article class="menu-card reveal" data-item="Taco" data-price="2000">
+          <div class="card-thumb" style="background-image:url('taco.jpg')"></div>
+          <div class="card-body">
+            <h3>Taco(Gastronom style)</h3>
+            <p>Soft, warm tortillas hugging your choice of sizzling chicken, beef, or shrimp, topped with fresh salsa, crunchy veggies, and a drizzle of our signature tangy-spicy taco sauce. Light enough for a snack, bold enough for a meal.
+💃 Street vibes, Gastronom style.
+
+
+
+ </p>
+            <div class="row">
+              <span class="price">₦2000</span>
+              <button class="btn primary order" data-item="Tacos">Order</button>
+            </div>
+          </div>
+        </article>
+     
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+    </section>
+    <section class="menu-section">
+    <h2 class="menu-title">🍹 Drinks & Sauces</h2>
+
+    <div class="menu-item">
+        <h3>Mayi Fruit Fizz</h3>
+        <p><div class="menu-item">
+    <h3>Mayi Fruit Fizz <span class="price">₦1500</span></h3>
+    <p>A bubbly, golden-green potion that plays with your senses — chilled, sweet, tangy, and refreshingly unpredictable. You’ll have to taste it to know the secret.</p>
+</div>
+  <em> More Drinks coming soon! </em>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ </p>
+    </div>
+
+    <h3 class="sub-title">Signature Sauces</h3>
+
+    <div class="menu-item">
+        <h4>Mayi Pepper Heat</h4>
+        <p>Bold, fiery, and smoky. This is not for the faint-hearted — the sauce that brings Naija street heat to your plate.</p>
+    </div>
+
+    <div class="menu-item">
+        <h4>Mayi Sweet Burn</h4>
+        <p>Sweet like first love, then bam — the spice hits. Balanced, addictive, unforgettable.</p>
+    </div>
+
+    <div class="menu-item">
+        <h4>Mayi Creamy Dip</h4>
+        <p>Smooth, tangy, with a hint of garlic. Perfect for fries, bread, or just licking off your finger.</p>
+    </div>
+
+    <div class="menu-item">
+        <h4>Mayi Tropical Tang</h4>
+        <p>Fruity sweetness meets spicy kick. A holiday in your mouth.</p>
+    </div>
+
+    <div class="menu-item">
+        <h4>Mayi Classic Ketchup</h4>
+        <p>Thicker, richer, and tastier than the supermarket stuff. This is ketchup, Mayi-style.</p>
+        </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+  
+
+    <div class="coming-soon">
+        <h3>🍝 Coming Soon: Mayi Homemade Pasta</h3>
+        <p>Freshly crafted pasta, made in-house with our signature twist. Bold flavors, silky textures — get ready.</p>
+    
+
+    </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="year2"></span> Gastronom</small>
+  </footer>
+</body>
+</html>
